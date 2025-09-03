@@ -1,0 +1,19 @@
+{
+  "version": "0.1.5",
+  "pub_date": "2024-01-01T00:00:00.000Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "",
+      "url": "https://github.com/SimplyComplianceZA/simply-encrypt-releases/releases/download/v0.1.5/Simply-Encrypt_0.1.5_x64_en-US.msi"
+    },
+    "darwin-x86_64": {
+      "signature": "",
+      "url": "https://github.com/SimplyComplianceZA/simply-encrypt-releases/releases/download/v0.1.5/Simply-Encrypt_0.1.5_x64.dmg"
+    },
+    "darwin-aarch64": {
+      "signature": "",
+      "url": "https://github.com/SimplyComplianceZA/simply-encrypt-releases/releases/download/v0.1.5/Simply-Encrypt_0.1.5_aarch64.dmg"
+    }
+  },
+  "notes": "Latest version of Simply Encrypt with bug fixes and improvements."
+}
